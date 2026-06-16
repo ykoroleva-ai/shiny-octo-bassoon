@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style Preview 1 — Игровой</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Trebuchet MS', Arial, sans-serif;
+      background: radial-gradient(circle at top left, #ffcf5c, #ff7aa2 45%, #6c63ff);
+      display: grid;
+      place-items: center;
+      color: #2b124c;
+    }
+    .card {
+      width: min(720px, 90vw);
+      background: rgba(255,255,255,0.92);
+      border: 5px solid #2b124c;
+      border-radius: 34px;
+      box-shadow: 12px 12px 0 #2b124c;
+      padding: 42px;
+    }
+    .eyebrow {
+      display: inline-block;
+      background: #ffcf5c;
+      border: 3px solid #2b124c;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-weight: 800;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 42px; margin: 0 0 12px; line-height: 1.05; }
+    p { font-size: 18px; margin-bottom: 28px; }
+    .options { display: grid; gap: 14px; }
+    button {
+      border: 3px solid #2b124c;
+      border-radius: 20px;
+      background: #fff;
+      color: #2b124c;
+      padding: 18px 20px;
+      font-size: 17px;
+      font-weight: 800;
+      text-align: left;
+      box-shadow: 5px 5px 0 #2b124c;
+    }
+    button:nth-child(2) { background: #e0ff77; }
+    button:nth-child(3) { background: #a8f7ff; }
+    button:nth-child(4) { background: #ffd1e4; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">Вопрос 2 из 6 ☕️</div>
+    <h1>Как выглядит твой идеальный выходной?</h1>
+    <p>Выбери вариант, который больше всего похож на тебя.</p>
+    <div class="options">
+      <button>🍰 Бранч, десерт и что-то сладкое к кофе</button>
+      <button>🫶 Встреча с друзьями в любимой кофейне</button>
+      <button>🌿 Прогулка, спорт и спокойный ритуал</button>
+      <button>✨ Устроить себе маленький праздник</button>
+    </div>
+  </main>
+</body>
+</html>

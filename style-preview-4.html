@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style Preview 4 — Тёплый уютный</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: linear-gradient(135deg, #efe0c8, #c68a58 55%, #315343);
+      color: #2e2018;
+      display: grid;
+      place-items: center;
+    }
+    .card {
+      width: min(720px, 90vw);
+      background: rgba(255, 248, 235, .94);
+      border-radius: 30px;
+      padding: 46px;
+      box-shadow: 0 28px 90px rgba(54, 35, 22, .28);
+      border: 1px solid rgba(92, 61, 38, .18);
+    }
+    .eyebrow {
+      font-family: Inter, Arial, sans-serif;
+      color: #315343;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    h1 { font-size: 44px; line-height: 1.05; margin: 16px 0 12px; }
+    p { font-family: Inter, Arial, sans-serif; color: #6f5643; line-height: 1.6; font-size: 17px; margin-bottom: 28px; }
+    .options { display: grid; gap: 14px; }
+    button {
+      border: 1px solid #dac4a8;
+      border-radius: 18px;
+      background: #fffaf0;
+      color: #2e2018;
+      padding: 18px 20px;
+      font-family: Inter, Arial, sans-serif;
+      font-size: 16px;
+      text-align: left;
+      box-shadow: 0 8px 22px rgba(54, 35, 22, .08);
+    }
+    button:hover { background: #315343; color: #fff8eb; border-color: #315343; }
+    .bean { font-size: 34px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="bean">☕️</div>
+    <div class="eyebrow">Вопрос 2 из 6</div>
+    <h1>Как выглядит твой идеальный выходной?</h1>
+    <p>Представь субботу без спешки. Какой кофейный ритуал тебе ближе?</p>
+    <div class="options">
+      <button>Бранч, выпечка и карамельный латте</button>
+      <button>Кофейня, друзья и капучино за разговором</button>
+      <button>Прогулка, свежий воздух и американо с овсяным молоком</button>
+      <button>Мокка со сливками и маленький праздник для себя</button>
+    </div>
+  </main>
+</body>
+</html>

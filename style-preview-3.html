@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style Preview 3 — Смелый</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial Black, Impact, system-ui, sans-serif;
+      background: #0f0b08;
+      color: #fff7e8;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    body:before {
+      content: "";
+      position: fixed;
+      inset: -20%;
+      background: radial-gradient(circle at 75% 20%, rgba(214, 92, 41, .45), transparent 32%), radial-gradient(circle at 25% 80%, rgba(54, 98, 76, .55), transparent 34%);
+    }
+    .card {
+      position: relative;
+      width: min(760px, 90vw);
+      border: 1px solid rgba(255,247,232,.18);
+      border-radius: 28px;
+      background: rgba(20, 14, 10, .82);
+      backdrop-filter: blur(18px);
+      padding: 48px;
+      box-shadow: 0 40px 120px rgba(0,0,0,.45);
+    }
+    .eyebrow { color: #d65c29; text-transform: uppercase; letter-spacing: .14em; font-size: 13px; }
+    h1 { font-size: 56px; line-height: .95; margin: 18px 0; text-transform: uppercase; }
+    p { color: #d6c4ad; font-family: Inter, Arial, sans-serif; font-size: 18px; }
+    .options { display: grid; gap: 14px; margin-top: 30px; }
+    button {
+      background: transparent;
+      border: 1px solid rgba(255,247,232,.22);
+      color: #fff7e8;
+      border-radius: 18px;
+      padding: 20px;
+      font-family: Inter, Arial, sans-serif;
+      font-size: 17px;
+      text-align: left;
+    }
+    button:hover { background: #d65c29; border-color: #d65c29; color: #0f0b08; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="eyebrow">Basecamp Coffee Personality</div>
+    <h1>Как выглядит твой идеальный выходной?</h1>
+    <p>Выбери честно. Кофе всё поймёт.</p>
+    <div class="options">
+      <button>Бранч, десерт и сладкий латте</button>
+      <button>Большой стол, друзья, разговоры до вечера</button>
+      <button>Маршрут, движение, чистый вкус</button>
+      <button>Мокка, сливки и полный режим “я заслужила”</button>
+    </div>
+  </main>
+</body>
+</html>

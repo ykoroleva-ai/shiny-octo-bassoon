@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Какая твоя кофейная личность? | Basecamp Coffee</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <!-- Стартовый экран -->
+    <section id="screen-start" class="card visible">
+      <div class="bean-icon">☕️</div>
+      <h1>Какая твоя кофейная личность?</h1>
+      <p>Ответь на 6 простых вопросов — и мы подберём напиток, который идеально тебе подходит.</p>
+      <button id="btn-start" class="btn-primary">Начать викторину</button>
+    </section>
+
+    <!-- Экран вопроса -->
+    <section id="screen-question" class="card">
+      <div class="progress-wrap">
+        <div class="progress-bar"><span id="progress-fill"></span></div>
+        <div class="progress-text">Вопрос <span id="q-num">1</span> из 6</div>
+      </div>
+      <h2 id="q-text"></h2>
+      <div id="answers-wrap" class="answers"></div>
+    </section>
+
+    <!-- Экран результата -->
+    <section id="screen-result" class="card">
+      <div class="result-badge" id="result-emoji"></div>
+      <h2 id="result-title"></h2>
+      <div class="result-coffee" id="result-coffee"></div>
+      <p class="result-tagline" id="result-tagline"></p>
+      <p class="result-desc" id="result-desc"></p>
+      <button id="btn-restart" class="btn-primary">Пройти ещё раз</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
